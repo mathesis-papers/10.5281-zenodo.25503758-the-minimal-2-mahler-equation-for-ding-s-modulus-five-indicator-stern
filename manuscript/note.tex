@@ -1,0 +1,261 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The minimal 2-Mahler equation for Ding's modulus-five indicator Stern sequence},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Mahler equations; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The minimal 2-Mahler equation for Ding's modulus-five indicator Stern sequence}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the $a_5$ minimal-equation part of Yubo Ding's Question~5
+(arXiv:2612.17056v2, \S13, p.~41), we prove that the least homogeneous
+$2$-Mahler order is $12$ by parity descent and a determinant computation.
+Every term in the resulting thirteen-term equation is necessary.
+With a nonzero rational right-hand side the least order is $11$.
+\end{abstract}
+
+\section{The two orders}
+
+Among the problems that Ding says \lq\lq remain open'' \cite[\S13, p.~41,
+item~5]{ding} is the following.
+\begin{quote}
+\lq\lq Determine the minimal $2$-Mahler functional equations satisfied by the
+generating functions of $a_m(n)$, $b_2(n)$, and $s_{\rm TM}(n)$, and
+establish their transcendence over $\mathbb Q(x)$ and algebraic
+independence relative to the Stern generating function.''
+\end{quote}
+We answer the minimal-equation question for $a_5$.
+Ding's indicator changes the Stern recurrence as soon as a term is divisible by
+the modulus. Write $a=a_5$ for the sequence in \cite[p.~31, (10.1)]{ding}.
+It starts with $a(0)=0$, $a(1)=1$ and satisfies, for $n\ge1$,
+\[
+ a(2n)=a(n),\qquad
+ a(2n+1)=
+ \begin{cases}
+ a(n)+a(n+1)&5\nmid a(n),\\
+ 2a(n)&5\mid a(n).
+ \end{cases}
+\]
+For example, $a(11)=a(5)+a(6)=3+2=5$, so $a(23)=10$.
+Write $A(x)=\sum_{n\ge0}a(n)x^n$.
+
+Put $K=\mathbb Q(x)$, viewed inside the field $\mathbb Q((x))$ of Laurent
+series at zero, and write $A_i=A(x^{2^i})$ for $i\ge0$.
+An equation $\sum_{i=0}^d p_i A_i=b$ with $p_i,b\in K$ and $p_d\ne0$
+has order $d$. For $b\ne0$ we may normalize to $b=1$.
+
+\begin{theorem}\label{thm:main}
+For Ding's $a_5$ \cite[(10.1)]{ding}, put $A_i=\sum_{n\ge0}a_5(n)x^{2^i n}$ for $i\ge0$.
+The first twelve series $A_0,\ldots,A_{11}$ are independent over $\mathbb Q(x)$.
+Equation~\eqref{eq:minors} below gives a relation on $A_0,\ldots,A_{12}$
+with integer polynomial coefficients and both end coefficients nonzero.
+Thus the least homogeneous order is $12$ over both $\mathbb Q[x]$ and $\mathbb Q(x)$.
+\end{theorem}
+
+Ding's Theorem~7 \cite[p.~33, (10.6)]{ding} gives $2$-kernel rank
+$2\cdot5(1+1/5)=12$. This rank measures the rational span of the sequences
+$(a(2^e n+j))_{n\ge0}$ for $e\ge0$ and $0\le j<2^e$.
+A scalar equation permits coefficients of arbitrarily high degree in $x$.
+We first exclude all such relations among the digit coordinates. We then
+show that the first twelve dilations recover all twelve coordinates.
+
+\section{The digit system}
+
+We encode Ding's freezing rule \cite[Lemma~8 and (10.4), pp.~31--32]{ding}
+using the slope of a pair modulo five.
+Use a column with a seed slot, five two-entry blocks labelled
+$r=0,1,2,3,4$ in that order, and a final slot. Let $v_0$ be the seed
+unit vector. For $n>0$ put $(u,v)=(a(n),a(n+1))$. If $5\nmid u$,
+place $(u,v)$ in the block labelled by $r=v/u\in\mathbb F_5$. If $5\mid u$, put $u$
+in the final slot. In either case set all unused entries to zero, giving
+the column $v_n$. Only the labels are computed modulo five.
+
+Define integer matrices $M_0,M_1$ by their actions on the individual
+summands. In the table, $E$ denotes the seed vector, $B_r(u,v)$ the
+column supported in block $r$, and $F(u)$ the column with last entry $u$.
+\[
+\begin{array}{lll}
+\toprule
+\text{input}&M_0&M_1\\ \midrule
+ E&E&B_1(1,1)\\
+ B_r(u,v),\ r\ne4&B_{r+1}(u,u+v)&B_{r/(1+r)}(u+v,v)\\
+ B_4(u,v)&B_0(u,u+v)&F(u+v)\\
+ F(u)&F(u)&F(2u)\\ \bottomrule
+\end{array}
+\]
+Indeed, when $u$ is a unit modulo five, the children have pairs
+$(u,u+v)$ and $(u+v,v)$. The odd child enters the last slot exactly
+when $1+r=0$. Once $5\mid u$, the first entries of the two children
+are $u$ and $2u$, so the second entry is dispensable. Since $a(2)=1$,
+the seed row also gives $v_{2n+j}=M_j v_n$ for $n=0$ and $j=0,1$.
+
+Let $c$ sum the first entries of the five blocks and the last slot.
+With $V(x)=\sum_{n\ge0}v_n x^n$ and $M(x)=M_0+xM_1$ we obtain
+\begin{equation}\label{eq:system}
+ A(x)=cV(x),\qquad V(x)=M(x)V(x^2).
+\end{equation}
+The matrix $M_0$ permutes the five blocks cyclically and applies a
+determinant-one shear in each. Its determinant is $1$, so $M(x)$ is
+invertible over $K$.
+
+\begin{lemma}\label{lem:ind}
+Let $v_n$ be the seed, pair or divisible column for Ding's
+modulus-five sequence defined in this section. For every integer $h\ge1$,
+the twelve entries of $\sum_{n\ge0}v_n x^{hn}$ are independent over $\mathbb Q(x)$.
+\end{lemma}
+\begin{proof}
+We give the binary case of the degree reduction of Adamczewski
+and Faverjon \cite[Lemma~7.5, pp.~83--84]{af17}. Clear denominators.
+First take $h=1$ and suppose that a nonzero
+polynomial row $P$ of least possible maximum degree $D$ annihilates $V$.
+Write
+\[
+ P(x)M(x)=Q_0(x^2)+xQ_1(x^2).
+\]
+At least one $Q_j$ is nonzero by invertibility. By \eqref{eq:system},
+the even and odd parts of $PV$ give $Q_j(x)V(x)=0$ separately.
+Both rows have degree at most $\lfloor(D+1)/2\rfloor$, forcing $D\le1$.
+
+For $P=P_0+xP_1$ each coefficient equation has row
+$(v_n^{\mathsf T},v_{n-1}^{\mathsf T})$ on the unknown entries of
+$P_0,P_1$, with $v_{-1}=0$. Taking rows in the order
+\[
+ 0,1,\ldots,16,\ 18,\ 20,\ 21,\ 23,\ 24,\ 25,\ 32
+\]
+gives a square matrix $C$ with $\det C=976\,562\,500$. Thus both rows
+vanish, a contradiction. For general $h$, write a polynomial relation row
+as $\sum_{j=0}^{h-1}x^j R_j(x^h)$. Separating exponents modulo $h$
+gives $R_j V=0$ for every $j$, finishing the proof.
+\end{proof}
+
+\section{Recovering the coordinates}
+
+For $s\ge0$ define an $(s+1)\times12$ matrix $O_s(x)$ by giving its
+rows, numbered from zero. Row $i$ is
+\[
+ c M(x^{2^i}) M(x^{2^{i+1}})\cdots M(x^{2^{s-1}})\quad (i<s),
+ \qquad\text{and row }s\text{ is }c.
+\]
+Iteration of \eqref{eq:system} gives
+$(A_0,\ldots,A_s)^{\mathsf T}=O_s(x)V(x^{2^s})$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+The matrix $O_{11}$ is invertible over $K$ since
+$\det O_{11}(2)\equiv53\pmod{101}$. Lemma~\ref{lem:ind} with $h=2048$
+now gives the asserted independence.
+
+Delete row $i$ of $O_{12}$ to form $O_{12}^{\widehat i}$. Then
+\begin{equation}\label{eq:minors}
+ \sum_{i=0}^{12}p_i(x) A(x^{2^i})=0,\qquad
+ p_i(x)=(-1)^i\det O_{12}^{\widehat i}(x).
+\end{equation}
+Indeed, adjoining any column of $O_{12}$ again as the first column gives
+zero determinant. Expansion along it shows that the signed minors
+annihilate each column. The first twelve rows form $O_{11}(x)M(x^{2048})$,
+and the last twelve form $O_{11}(x^2)$. Consequently
+\[
+ p_{12}=\det O_{11}(x)\det M(x^{2048})\ne0,\qquad
+ p_0=\det O_{11}(x^2)\ne0. \qedhere
+\]
+\end{proof}
+
+\noindent
+For reproducibility, both determinant tests can be made modulo $101$.
+For $C$, generate $v_1,\ldots,v_{32}$ in order by applying
+$M_{n\bmod 2}$ to $v_{\lfloor n/2\rfloor}$. For $O_{11}(2)$ start with
+$R=c$, $z=2$. Eleven times, multiply $R$ on the right by $M(z)$,
+append $c$ as the last row, then square $z$. Elimination gives $\det C\equiv 65$ and $\det R\equiv53$.
+At this point $z=25$ and $\det M(z)\equiv26$, giving $p_{12}(2)\equiv65$.
+
+\begin{corollary}
+For each integer $h\ge1$, let $B_i=\sum_{n\ge0}a_5(n)x^{h2^i n}$
+for $0\le i\le12$, where $a_5$ is Ding's modulus-five indicator sequence.
+Any twelve of these thirteen series are independent over $\mathbb Q(x)$.
+The relation over $\mathbb Q(x)$ on all thirteen is unique up to scaling.
+\end{corollary}
+\begin{proof}
+The signed minors in \eqref{eq:minors}, in order, reduce at $2$ modulo $101$ to
+\[
+ (3,100,99,13,84,17,64,86,19,49,29,60,65).
+\]
+To compute them, multiply the final $R$ above by $M(25)$, append $c$,
+then delete each row in turn and take the determinant with alternating sign.
+Thus every maximal minor is a nonzero polynomial and stays nonzero
+under $x\mapsto x^h$. Deleting any row of $O_{12}(x^h)$ therefore leaves
+an invertible matrix acting on $V(x^{4096h})$. Lemma~\ref{lem:ind}
+gives independence. The span has dimension twelve by \eqref{eq:minors}
+with $x$ replaced by $x^h$, so the relation space has dimension one.
+\end{proof}
+
+\section{An equation with right-hand side one}
+Adamczewski and Faverjon \cite[Algorithm~1.3, p.~559, and Lemma~2.2,
+pp.~562--563]{af18} treat minimal inhomogeneous equations via the span of
+$1$ and the dilations. Here we can recover $1$ directly.
+
+\begin{corollary}
+Let $A(x)=\sum_{n\ge0}a_5(n)x^n$ for Ding's modulus-five indicator
+sequence $a_5$. The least integer $d\ge0$ for which
+$\sum_{i=0}^d q_i(x)A(x^{2^i})=1$ with $q_i\in\mathbb Q(x)$
+and $q_d\ne0$ is $11$. The same minimum holds for any prescribed
+nonzero right-hand side in $\mathbb Q(x)$.
+\end{corollary}
+\begin{proof}
+Division by the right-hand side preserves the order.
+The seed coordinate of $V$ is identically $1$. Thus
+$E^{\mathsf T}O_{11}^{-1}(A_0,\ldots,A_{11})^{\mathsf T}=1$.
+Conversely, subtract an equation normalized to $1$ of order $d$ from
+its image under $x\mapsto x^2$. The result is homogeneous of order $d+1$,
+since its top coefficient is $q_d(x^2)\ne0$. Hence $d\ge11$.
+\end{proof}
+
+\paragraph{Scope.}\raggedright
+The Lean file \href{https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/AFiveDigitModel.lean}{\texttt{AFiveDigitModel.lean}}
+gives the digit laws and output in \texttt{digitVector\_even},
+\texttt{digitVector\_odd} and \texttt{digitVector\_read}. The theorem
+\href{https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/AFiveCoordinates.lean}{\texttt{independent\_coordinates}}
+excludes polynomial relations on $V$, and
+\href{https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/AFiveMahlerOrder.lean}{\texttt{ding\_q5\_a\_five}}
+gives \eqref{eq:minors}, $p_{12}\ne0$ and minimality over both rings.
+The residue argument for general $h$, the formula for $p_0$ and
+Corollaries~3 and~4 are written proofs. The thirteen residues in
+Corollary~3 are finite determinant evaluations reproduced by \texttt{check.py}.
+The transcendence and algebraic independence parts of Question~5
+and the other sequences lie outside this result.
+
+\begin{thebibliography}{9}
+\bibitem{af17} Boris Adamczewski and Colin Faverjon,
+\emph{M\'ethode de Mahler : relations lin\'eaires, transcendance et applications
+aux nombres automatiques}, Proc. London Math. Soc. (3) 115 (2017), 55--90.
+\href{https://doi.org/10.1112/plms.12038}{doi:10.1112/plms.12038}.
+\bibitem{af18} Boris Adamczewski and Colin Faverjon,
+\emph{M\'ethode de Mahler, transcendance et relations lin\'eaires : aspects effectifs},
+J. Th\'eor. Nombres Bordeaux 30 (2018), 557--573.
+\href{https://doi.org/10.5802/jtnb.1039}{doi:10.5802/jtnb.1039}.
+\bibitem{ding} Yubo Ding, \emph{Reduction and Complexity of Meta-Automatic
+and Meta-Regular Sequences}, \href{https://arxiv.org/pdf/2612.17056v2}{arXiv:2612.17056v2}
+(11 December 2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

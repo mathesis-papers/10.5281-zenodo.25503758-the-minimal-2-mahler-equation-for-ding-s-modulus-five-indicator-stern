@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:ding-2026-original-indicator-mahler-order-modulus-five:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/AFiveMahlerOrder.lean"
+      },
+      "lineage": "collected:ding-2026-original-indicator-mahler-order-modulus-five:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ding-2026-original-indicator-mahler-order-modulus-five",
+      "scope": "in_scope",
+      "statement": "For Ding's $a_5$ \\cite[(10.1)]{ding}, put $A_i=\\sum_{n\\ge0}a_5(n)x^{2^i n}$ for $i\\ge0$.\nThe first twelve series $A_0,\\ldots,A_{11}$ are independent over $\\mathbb Q(x)$.\nEquation~\\eqref{eq:minors} below gives a relation on $A_0,\\ldots,A_{12}$\nwith integer polynomial coefficients and both end coefficients nonzero.\nThus the least homogeneous order is $12$ over both $\\mathbb Q[x]$ and $\\mathbb Q(x)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The minimal 2-Mahler equation for Ding's modulus-five indicator Stern sequence",
+      "toolchain": null,
+      "version": 1,
+      "work": "ding-2026-original-indicator-mahler-order-modulus-five"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:ding-2026-original-indicator-mahler-order-modulus-five:1:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/AFiveMahlerOrder.lean"
+      },
+      "lineage": "collected:ding-2026-original-indicator-mahler-order-modulus-five:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ding-2026-original-indicator-mahler-order-modulus-five",
+      "scope": "in_scope",
+      "statement": "Let $v_n$ be the seed, pair or divisible column for Ding's\nmodulus-five sequence defined in this section. For every integer $h\\ge1$,\nthe twelve entries of $\\sum_{n\\ge0}v_n x^{hn}$ are independent over $\\mathbb Q(x)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The minimal 2-Mahler equation for Ding's modulus-five indicator Stern sequence",
+      "toolchain": null,
+      "version": 1,
+      "work": "ding-2026-original-indicator-mahler-order-modulus-five"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:ding-2026-original-indicator-mahler-order-modulus-five:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/AFiveMahlerOrder.lean"
+      },
+      "lineage": "collected:ding-2026-original-indicator-mahler-order-modulus-five:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ding-2026-original-indicator-mahler-order-modulus-five",
+      "scope": "in_scope",
+      "statement": "For each integer $h\\ge1$, let $B_i=\\sum_{n\\ge0}a_5(n)x^{h2^i n}$\nfor $0\\le i\\le12$, where $a_5$ is Ding's modulus-five indicator sequence.\nAny twelve of these thirteen series are independent over $\\mathbb Q(x)$.\nThe relation over $\\mathbb Q(x)$ on all thirteen is unique up to scaling.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The minimal 2-Mahler equation for Ding's modulus-five indicator Stern sequence",
+      "toolchain": null,
+      "version": 1,
+      "work": "ding-2026-original-indicator-mahler-order-modulus-five"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:ding-2026-original-indicator-mahler-order-modulus-five:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/AFiveMahlerOrder.lean"
+      },
+      "lineage": "collected:ding-2026-original-indicator-mahler-order-modulus-five:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ding-2026-original-indicator-mahler-order-modulus-five",
+      "scope": "in_scope",
+      "statement": "Let $A(x)=\\sum_{n\\ge0}a_5(n)x^n$ for Ding's modulus-five indicator\nsequence $a_5$. The least integer $d\\ge0$ for which\n$\\sum_{i=0}^d q_i(x)A(x^{2^i})=1$ with $q_i\\in\\mathbb Q(x)$\nand $q_d\\ne0$ is $11$. The same minimum holds for any prescribed\nnonzero right-hand side in $\\mathbb Q(x)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The minimal 2-Mahler equation for Ding's modulus-five indicator Stern sequence",
+      "toolchain": null,
+      "version": 1,
+      "work": "ding-2026-original-indicator-mahler-order-modulus-five"
+    }
+  ]
+}

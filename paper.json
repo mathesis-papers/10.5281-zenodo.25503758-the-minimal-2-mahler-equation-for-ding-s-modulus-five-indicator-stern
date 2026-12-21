@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 70593,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "46f5a292025cc5e27b51d896ca0679265312266c2b3e648f53f860d16330de13",
+      "sha256": "46f5a292025cc5e27b51d896ca0679265312266c2b3e648f53f860d16330de13"
+    },
+    "source": {
+      "bytes": 7425,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "68d4161bb5fa201a7e02a820d5e7af7c9eb620000545238e41e6593cdbd46306",
+      "sha256": "68d4161bb5fa201a7e02a820d5e7af7c9eb620000545238e41e6593cdbd46306"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For the a₅ minimal-equation part of Yubo Ding’s Question 5 (arXiv:2612.17056v2, §13, p. 41), we prove that the least homogeneous 2-Mahler order is 12 by parity descent and a determinant computation. Every term in the resulting thirteen-term equation is necessary. With a nonzero rational right-hand side the least order is 11.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/AFiveMahlerOrder.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 70593,
+      "sha256": "46f5a292025cc5e27b51d896ca0679265312266c2b3e648f53f860d16330de13",
+      "url": "/api/v1/collected-papers/ding-2026-original-indicator-mahler-order-modulus-five/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T20:22:57.110584555Z",
+    "record": "ding-2026-original-indicator-mahler-order-modulus-five",
+    "repository_name": "10.5281-zenodo.25503758-the-minimal-2-mahler-equation-for-ding-s-modulus-five-indicator-stern",
+    "source": {
+      "bytes": 7425,
+      "sha256": "68d4161bb5fa201a7e02a820d5e7af7c9eb620000545238e41e6593cdbd46306",
+      "url": "/api/v1/collected-papers/ding-2026-original-indicator-mahler-order-modulus-five/files/source?version=1"
+    },
+    "title": "The minimal 2-Mahler equation for Ding's modulus-five indicator Stern sequence",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T20:22:57.110584555Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "ding-2026-original-indicator-mahler-order-modulus-five"
+  }
+}
