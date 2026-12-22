@@ -5,13 +5,15 @@
 For the a₅ minimal-equation part of Yubo Ding’s Question 5 (arXiv:2612.17056v2, §13, p. 41), we prove that the least homogeneous 2-Mahler order is 12 by parity descent and a determinant computation. Every term in the resulting thirteen-term equation is necessary. With a nonzero rational right-hand side the least order is 11.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25503759](https://doi.org/10.5281/zenodo.25503759)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25503758](https://doi.org/10.5281/zenodo.25503758)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [ding-2026-original-indicator-mahler-order-modulus-five](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ding-2026-original-indicator-mahler-order-modulus-five?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The minimal 2-Mahler equation for Ding's modulus-five indicator Stern sequence. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ding-2026-original-indicator-mahler-order-modulus-five?version=1
+Haobo Ma, Wenlin Zhang (2026). The minimal 2-Mahler equation for Ding's modulus-five indicator Stern sequence. Mathesis, version 1. https://doi.org/10.5281/zenodo.25503759
 
 ## Statement progress
 
